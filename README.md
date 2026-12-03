@@ -401,6 +401,7 @@ Tools that bridge Codex with other AI coding agents.
 - [Porting Skills to OpenAI Codex (fsck.com)](https://blog.fsck.com/2025/10/27/skills-for-openai-codex/) - Deep-dive on porting Claude Code's skills system to Codex CLI with a working SKILL.md authoring walkthrough.
 - [Skills in OpenAI Codex (fsck.com)](https://blog.fsck.com/2025/12/19/codex-skills/) - Follow-up covering the official skills feature flag launch, skill discovery, and invocation syntax.
 - [Codex CLI Automation: 3 Workflow Patterns (SmartScope)](https://smartscope.blog/en/generative-ai/chatgpt/codex-cli-automation-workflow-patterns/) - Production-ready automation patterns: GitHub Actions integration, cron-triggered runs, and CI pipeline embedding.
+- [Codex Pulse](https://codex-pulse.com/) - Community status tracker, daily fixed-task SVG self-test gallery, and bilingual guides covering `AGENTS.md`, `config.toml`, and Codex CLI troubleshooting.
 - [How to Run Codex CLI Safely in GitHub Actions (SmartScope)](https://smartscope.blog/en/generative-ai/chatgpt/codex-cli-github-actions/) - Security-focused guide to sandboxing Codex in CI, secret management, and approval policy configuration.
 - [Deployment Workflows with Codex CLI (DeployHQ)](https://www.deployhq.com/blog/getting-started-with-openai-codex-cli-ai-powered-code-generation-from-your-terminal) - Deployment-focused guide with practical examples for CI/CD pipelines and code review automation.
 
