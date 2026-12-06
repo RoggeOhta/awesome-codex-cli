@@ -187,6 +187,7 @@ Reusable instruction bundles in `SKILL.md` format. Place in `~/.codex/skills/` (
 - [aklofas/kicad-happy](https://github.com/aklofas/kicad-happy) - KiCad PCB design assistant. Proof that skills can go deep into niche domains. ![GitHub stars](https://img.shields.io/github/stars/aklofas/kicad-happy?style=flat-square)
 - [qtzx06/yolodex](https://github.com/qtzx06/yolodex) - Computer vision / YOLO model training workflow. ![GitHub stars](https://img.shields.io/github/stars/qtzx06/yolodex?style=flat-square)
 - [Frankieli123/grok-skill](https://github.com/Frankieli123/grok-skill) - Log analysis and pattern matching. Useful for debugging production issues. ![GitHub stars](https://img.shields.io/github/stars/Frankieli123/grok-skill?style=flat-square)
+- [FeraTerra/quant-execution-skill](https://github.com/FeraTerra/quant-execution-skill) - Quantitative trading execution guardrails, L3 FIFO queue math, and pre-deploy order-book simulation for Polymarket and Hyperliquid bots in Codex CLI. ![GitHub stars](https://img.shields.io/github/stars/FeraTerra/quant-execution-skill?style=flat-square)
 
 ## Plugins
 
