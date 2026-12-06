@@ -207,6 +207,7 @@ User-defined shell scripts that run at specific points in the agentic loop. Requ
 - [shanraisshan/codex-cli-hooks](https://github.com/shanraisshan/codex-cli-hooks) - Starter hooks collection: pre-commit validation, cost tracking, notification triggers. ![GitHub stars](https://img.shields.io/github/stars/shanraisshan/codex-cli-hooks?style=flat-square)
 - [liewcf/codex-notify-macos](https://github.com/liewcf/codex-notify-macos) - macOS notification hook - get alerted when long-running tasks complete. ![GitHub stars](https://img.shields.io/github/stars/liewcf/codex-notify-macos?style=flat-square)
 - [vcz-Gray/loophaus](https://github.com/vcz-Gray/loophaus) - Cross-platform iterative development loops via Stop hooks. ![GitHub stars](https://img.shields.io/github/stars/vcz-Gray/loophaus?style=flat-square)
+- [akobirjontulqinovfuture/keelyard](https://github.com/akobirjontulqinovfuture/keelyard) - Hooks and an MCP server that block Codex from finishing until a passing test run after the last edit, and rewind any agent step from a shadow git directory (checked against Codex CLI in CI). ![GitHub stars](https://img.shields.io/github/stars/akobirjontulqinovfuture/keelyard?style=flat-square)
 
 ## MCP Servers
 
