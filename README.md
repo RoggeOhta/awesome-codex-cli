@@ -241,6 +241,8 @@ Codex can connect to MCP servers (as client) and expose itself as an MCP server 
 - [mrphrazer/agentic-malware-analysis](https://github.com/mrphrazer/agentic-malware-analysis) - Agentic malware analysis environment with MCP-connected disassemblers and RE tooling. ![GitHub stars](https://img.shields.io/github/stars/mrphrazer/agentic-malware-analysis?style=flat-square)
 - [Dekelelz/let-them-talk](https://github.com/Dekelelz/let-them-talk) - MCP message broker + web dashboard for inter-agent communication. Lets Codex, Claude Code, Gemini CLI talk to each other. ![GitHub stars](https://img.shields.io/github/stars/Dekelelz/let-them-talk?style=flat-square)
 
+- [IMBAwallet/agent-mcp](https://github.com/IMBAwallet/agent-mcp) - Ed25519 prepaid spend-only MCP servers (`npx -y @imba_wallet/agent-mcp-docs@0.1.5` & hosted `https://imbawallet.com/mcp/docs`), OpenAPI 3.0.3, and portable Agent Skill (`skills/imba-agent/SKILL.md`) for virtual Visa/Mastercard cards, travel eSIMs (150+ countries), and 20,000+ gift cards with zero crypto-withdrawal endpoints. ![GitHub stars](https://img.shields.io/github/stars/IMBAwallet/agent-mcp?style=social)
+
 ## IDE & Editor Integrations
 
 - [VS Code Extension (Official)](https://marketplace.visualstudio.com/items?itemName=openai.chatgpt) - The official extension. Inline chat, terminal integration, code actions.
