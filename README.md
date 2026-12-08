@@ -123,6 +123,7 @@ Multi-agent orchestration with `.toml` definitions. Codex supports parallel fan-
 - [aannoo/hcom](https://github.com/aannoo/hcom) - Hierarchical agent communication framework. Agents delegate subtasks with context preservation. ![GitHub stars](https://img.shields.io/github/stars/aannoo/hcom?style=flat-square)
 - [obra/external-subagents](https://github.com/obra/external-subagents) - Run subagents as external processes with custom sandboxing. ![GitHub stars](https://img.shields.io/github/stars/obra/external-subagents?style=flat-square)
 - [GreenSheep01201/claw-empire](https://github.com/GreenSheep01201/claw-empire) - Local-first AI agent office simulator. Orchestrates CLI, OAuth, and API-connected agents as a virtual autonomous company. ![GitHub stars](https://img.shields.io/github/stars/GreenSheep01201/claw-empire?style=flat-square)
+- [Halfcycle-AI/halfcycle-cli](https://github.com/Halfcycle-AI/halfcycle-cli) - Analyst, architect, builder, reviewer and tester agents for Codex CLI: questions and a spec first, parallel builds in worktrees, every task reviewed by agents that did not write it. Freemium, sign-in required. ![GitHub stars](https://img.shields.io/github/stars/Halfcycle-AI/halfcycle-cli?style=flat-square)
 
 ## Skills
 
