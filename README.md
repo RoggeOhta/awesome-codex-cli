@@ -313,6 +313,7 @@ Codex supports `openai_base_url` for custom model providers. Use any OpenAI-comp
 - [lzjever/air-gapped](https://github.com/lzjever/air-gapped) - Portable Codex CLI + vLLM for air-gapped/offline use. ![GitHub stars](https://img.shields.io/github/stars/lzjever/air-gapped?style=flat-square)
 - [maksimzayats/acodex](https://github.com/maksimzayats/acodex) - Typed Python SDK for the Codex CLI (sync/async, streaming JSONL events, structured items). ![GitHub stars](https://img.shields.io/github/stars/maksimzayats/acodex?style=flat-square)
 - [icebear0828/codex-proxy](https://github.com/icebear0828/codex-proxy) - Lightweight local relay that converts Codex Desktop's Responses API to multiple protocol interfaces (OpenAI, Anthropic, Gemini). ![GitHub stars](https://img.shields.io/github/stars/icebear0828/codex-proxy?style=flat-square)
+- [MoyuFamily/ai-relay](https://github.com/MoyuFamily/ai-relay) - Personal multi-relay AI API gateway supporting Codex (`/v1/responses`), Claude Code (`/v1/messages`), and Gemini Native (`/v1beta`) with Tier failover, 429 cooldown, balance probing, 1-click Cloudflare/Vercel/Docker deploy, and zero-pollution `airelay run codex` launcher. ![GitHub stars](https://img.shields.io/github/stars/MoyuFamily/ai-relay?style=flat-square)
 
 ## CI/CD & Automation
 
