@@ -253,6 +253,7 @@ Codex can connect to MCP servers (as client) and expose itself as an MCP server 
 - [smallmain/vscode-unify-chat-provider](https://github.com/smallmain/vscode-unify-chat-provider) - Unify multiple AI agents (Codex, Claude, Copilot) under one VS Code chat interface. ![GitHub stars](https://img.shields.io/github/stars/smallmain/vscode-unify-chat-provider?style=flat-square)
 - [folke/sidekick.nvim](https://github.com/folke/sidekick.nvim) - Neovim AI sidekick supporting Claude, Gemini, Grok, Codex, Copilot CLI and more. Built-in AI terminal. ![GitHub stars](https://img.shields.io/github/stars/folke/sidekick.nvim?style=flat-square)
 - [Haleclipse/Codex-JetBrains](https://github.com/Haleclipse/Codex-JetBrains) - Run VS Code-based coding agents and extensions (including Codex) seamlessly within JetBrains IDEs. ![GitHub stars](https://img.shields.io/github/stars/Haleclipse/Codex-JetBrains?style=flat-square)
+- [JJordan0C/owlr-ai](https://github.com/JJordan0C/owlr-ai) - VS Code extension and Rust CLI that replays Codex CLI and Codex Desktop edits live in the editor as they are written and groups them per prompt. ![GitHub stars](https://img.shields.io/github/stars/JJordan0C/owlr-ai?style=flat-square)
 
 ## GUI & Desktop Apps
 
