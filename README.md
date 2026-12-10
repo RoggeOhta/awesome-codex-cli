@@ -240,6 +240,7 @@ Codex can connect to MCP servers (as client) and expose itself as an MCP server 
 - [PleasePrompto/notebooklm-mcp](https://github.com/PleasePrompto/notebooklm-mcp) - Connect Codex to NotebookLM for research-augmented coding. ![GitHub stars](https://img.shields.io/github/stars/PleasePrompto/notebooklm-mcp?style=flat-square)
 - [mrphrazer/agentic-malware-analysis](https://github.com/mrphrazer/agentic-malware-analysis) - Agentic malware analysis environment with MCP-connected disassemblers and RE tooling. ![GitHub stars](https://img.shields.io/github/stars/mrphrazer/agentic-malware-analysis?style=flat-square)
 - [Dekelelz/let-them-talk](https://github.com/Dekelelz/let-them-talk) - MCP message broker + web dashboard for inter-agent communication. Lets Codex, Claude Code, Gemini CLI talk to each other. ![GitHub stars](https://img.shields.io/github/stars/Dekelelz/let-them-talk?style=flat-square)
+- [muranwirebaugh-cmyk/ours-mcp](https://github.com/muranwirebaugh-cmyk/ours-mcp) - Non-custodial Streamable HTTP and stdio MCP server for Codex CLI (`codex mcp add`) exposing 48 standard tools and 50 SubaccountRouter/Binance Agentic Wallet zero-private-key session tools across 11 live Pyth perpetual feeds (BTC, ETH, 24/7 Gold XAU, Silver XAG) on BNB Chain Testnet with 0.02% OI-balancing fees and 0% profit haircut. ![GitHub stars](https://img.shields.io/github/stars/muranwirebaugh-cmyk/ours-mcp?style=flat-square)
 
 ## IDE & Editor Integrations
 
