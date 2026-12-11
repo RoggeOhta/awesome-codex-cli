@@ -403,6 +403,7 @@ Tools that bridge Codex with other AI coding agents.
 - [Codex CLI Automation: 3 Workflow Patterns (SmartScope)](https://smartscope.blog/en/generative-ai/chatgpt/codex-cli-automation-workflow-patterns/) - Production-ready automation patterns: GitHub Actions integration, cron-triggered runs, and CI pipeline embedding.
 - [How to Run Codex CLI Safely in GitHub Actions (SmartScope)](https://smartscope.blog/en/generative-ai/chatgpt/codex-cli-github-actions/) - Security-focused guide to sandboxing Codex in CI, secret management, and approval policy configuration.
 - [Deployment Workflows with Codex CLI (DeployHQ)](https://www.deployhq.com/blog/getting-started-with-openai-codex-cli-ai-powered-code-generation-from-your-terminal) - Deployment-focused guide with practical examples for CI/CD pipelines and code review automation.
+- [Codex CLI Reference (turboai.dev)](https://www.turboai.dev/docs/codex) - Unofficial reference generated from the Codex source at each release: hook events and payloads, plugins, `config.toml` keys, permissions and sandbox modes, and the environment variables the code reads.
 
 ## Videos & Podcasts
 
