@@ -173,6 +173,8 @@ Reusable instruction bundles in `SKILL.md` format. Place in `~/.codex/skills/` (
 - [Bhanunamikaze/Agentic-SEO-Skill](https://github.com/Bhanunamikaze/Agentic-SEO-Skill) - LLM-first SEO analysis with 16 sub-skills, 10 specialist agents, and 33 utility scripts. ![GitHub stars](https://img.shields.io/github/stars/Bhanunamikaze/Agentic-SEO-Skill?style=flat-square)
 - [Gitmaxd/deepagents-cli-codex-skill](https://github.com/Gitmaxd/deepagents-cli-codex-skill) - Deep Agents CLI skill - scaffolds Codex skills and launches production subagent pipelines. ![GitHub stars](https://img.shields.io/github/stars/Gitmaxd/deepagents-cli-codex-skill?style=flat-square)
 
+- [aniketatgithub/oncall-skills](https://github.com/aniketatgithub/oncall-skills) - Nine on-call/production-engineering skills in SKILL.md format (change safety, alert triage, rollback calls, postmortems), each with a deterministic executable check and published evals; works in Codex CLI via skills.sh or manual copy to ~/.codex/skills/. ![GitHub stars](https://img.shields.io/github/stars/aniketatgithub/oncall-skills?style=flat-square)
+
 ### Skills Management
 
 - [Shpigford/chops](https://github.com/Shpigford/chops) - macOS app to browse, edit, and manage skills across Claude Code, Cursor, Codex, and more. ![GitHub stars](https://img.shields.io/github/stars/Shpigford/chops?style=flat-square)
