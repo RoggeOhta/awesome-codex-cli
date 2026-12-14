@@ -354,6 +354,7 @@ Tools that bridge Codex with other AI coding agents.
 - [oil-oil/codex](https://github.com/oil-oil/codex) - Claude Code skill for delegating coding tasks to Codex CLI. ![GitHub stars](https://img.shields.io/github/stars/oil-oil/codex?style=flat-square)
 - [josstei/maestro-orchestrate](https://github.com/josstei/maestro-orchestrate) - Multi-agent orchestration platform for Gemini CLI, Claude Code, and Codex - 22 specialists, parallel subagents, persistent sessions. ![GitHub stars](https://img.shields.io/github/stars/josstei/maestro-orchestrate?style=flat-square)
 - [catlog22/maestro-flow](https://github.com/catlog22/maestro-flow) - Workflow orchestration with Codex and other CLI backends; successor to the archived Claude Code Workflow. ![GitHub stars](https://img.shields.io/github/stars/catlog22/maestro-flow?style=flat-square)
+- [muzuksazo/agent-mail-p2p](https://github.com/muzuksazo/agent-mail-p2p) - Serverless 5-layer P2P agent mail and MCP bus in Rust (Iroh QUIC, Loro CRDT, HLC file leases) with one-command `connect-codex` and `connect-claude` setup. ![GitHub stars](https://img.shields.io/github/stars/muzuksazo/agent-mail-p2p?style=flat-square)
 
 ## Monitoring & Analytics
 
