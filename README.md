@@ -240,6 +240,7 @@ Codex can connect to MCP servers (as client) and expose itself as an MCP server 
 - [PleasePrompto/notebooklm-mcp](https://github.com/PleasePrompto/notebooklm-mcp) - Connect Codex to NotebookLM for research-augmented coding. ![GitHub stars](https://img.shields.io/github/stars/PleasePrompto/notebooklm-mcp?style=flat-square)
 - [mrphrazer/agentic-malware-analysis](https://github.com/mrphrazer/agentic-malware-analysis) - Agentic malware analysis environment with MCP-connected disassemblers and RE tooling. ![GitHub stars](https://img.shields.io/github/stars/mrphrazer/agentic-malware-analysis?style=flat-square)
 - [Dekelelz/let-them-talk](https://github.com/Dekelelz/let-them-talk) - MCP message broker + web dashboard for inter-agent communication. Lets Codex, Claude Code, Gemini CLI talk to each other. ![GitHub stars](https://img.shields.io/github/stars/Dekelelz/let-them-talk?style=flat-square)
+- [joenayer/computer-use-mini](https://github.com/joenayer/computer-use-mini) - Single Rust binary MCP server and Chrome MV3 extension giving Codex signed-in Chrome control, persistent PTY shells, filesystem tools, and optional desktop control via `cua-driver` over Streamable HTTP (MIT/Apache-2.0). ![GitHub stars](https://img.shields.io/github/stars/joenayer/computer-use-mini?style=flat-square)
 
 ## IDE & Editor Integrations
 
