@@ -354,6 +354,7 @@ Tools that bridge Codex with other AI coding agents.
 - [oil-oil/codex](https://github.com/oil-oil/codex) - Claude Code skill for delegating coding tasks to Codex CLI. ![GitHub stars](https://img.shields.io/github/stars/oil-oil/codex?style=flat-square)
 - [josstei/maestro-orchestrate](https://github.com/josstei/maestro-orchestrate) - Multi-agent orchestration platform for Gemini CLI, Claude Code, and Codex - 22 specialists, parallel subagents, persistent sessions. ![GitHub stars](https://img.shields.io/github/stars/josstei/maestro-orchestrate?style=flat-square)
 - [catlog22/maestro-flow](https://github.com/catlog22/maestro-flow) - Workflow orchestration with Codex and other CLI backends; successor to the archived Claude Code Workflow. ![GitHub stars](https://img.shields.io/github/stars/catlog22/maestro-flow?style=flat-square)
+- [allie-31234131/harness-for-t3-code](https://github.com/allie-31234131/harness-for-t3-code) - Windows installer that turns Codex, Claude Code and OpenCode inside T3 Code into one team: lead/worker roles, shared memory over MCP, and delegation that respects 5h/weekly usage limits. ![GitHub stars](https://img.shields.io/github/stars/allie-31234131/harness-for-t3-code?style=flat-square)
 
 ## Monitoring & Analytics
 
