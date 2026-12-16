@@ -240,6 +240,7 @@ Codex can connect to MCP servers (as client) and expose itself as an MCP server 
 - [PleasePrompto/notebooklm-mcp](https://github.com/PleasePrompto/notebooklm-mcp) - Connect Codex to NotebookLM for research-augmented coding. ![GitHub stars](https://img.shields.io/github/stars/PleasePrompto/notebooklm-mcp?style=flat-square)
 - [mrphrazer/agentic-malware-analysis](https://github.com/mrphrazer/agentic-malware-analysis) - Agentic malware analysis environment with MCP-connected disassemblers and RE tooling. ![GitHub stars](https://img.shields.io/github/stars/mrphrazer/agentic-malware-analysis?style=flat-square)
 - [Dekelelz/let-them-talk](https://github.com/Dekelelz/let-them-talk) - MCP message broker + web dashboard for inter-agent communication. Lets Codex, Claude Code, Gemini CLI talk to each other. ![GitHub stars](https://img.shields.io/github/stars/Dekelelz/let-them-talk?style=flat-square)
+- [FlicLabs/usps-mail-mcp](https://github.com/FlicLabs/usps-mail-mcp) - Zero-API-key MCP server (17 tools via `https://mcpmails.com/mcp/physical` or `npx -y github:FlicLabs/usps-mail-mcp`) and Codex plugin/skill for sending real USPS letters ($2.49), Handwritten Letters ($5.99), Certified Mail ($12.99), photo postcards ($1.99), and EDDM drops via Stripe Checkout or HTTP x402 Base USDC. ![GitHub stars](https://img.shields.io/github/stars/FlicLabs/usps-mail-mcp?style=flat-square)
 
 ## IDE & Editor Integrations
 
