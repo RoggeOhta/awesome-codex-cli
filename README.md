@@ -240,6 +240,7 @@ Codex can connect to MCP servers (as client) and expose itself as an MCP server 
 - [PleasePrompto/notebooklm-mcp](https://github.com/PleasePrompto/notebooklm-mcp) - Connect Codex to NotebookLM for research-augmented coding. ![GitHub stars](https://img.shields.io/github/stars/PleasePrompto/notebooklm-mcp?style=flat-square)
 - [mrphrazer/agentic-malware-analysis](https://github.com/mrphrazer/agentic-malware-analysis) - Agentic malware analysis environment with MCP-connected disassemblers and RE tooling. ![GitHub stars](https://img.shields.io/github/stars/mrphrazer/agentic-malware-analysis?style=flat-square)
 - [Dekelelz/let-them-talk](https://github.com/Dekelelz/let-them-talk) - MCP message broker + web dashboard for inter-agent communication. Lets Codex, Claude Code, Gemini CLI talk to each other. ![GitHub stars](https://img.shields.io/github/stars/Dekelelz/let-them-talk?style=flat-square)
+- [TestMu Embody](https://github.com/LambdaTest/embody) - Hosted MCP server and skills that lease Codex a real iPhone, a real Android phone, an Android emulator, an iOS Simulator, a Mac or a Linux desktop: Codex sees the screen, taps and types, and runs commands on the Mac, Linux and emulator machines. Add with `codex mcp add embody --url https://embody-mcp.lambdatest.com/mcp` (OAuth sign-in, free plan, then billed per minute). ![GitHub stars](https://img.shields.io/github/stars/LambdaTest/embody?style=flat-square)
 
 ## IDE & Editor Integrations
 
