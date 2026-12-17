@@ -232,6 +232,7 @@ Codex can connect to MCP servers (as client) and expose itself as an MCP server 
 - [agency-ai-solutions/openai-codex-mcp](https://github.com/agency-ai-solutions/openai-codex-mcp) - Full-featured Codex MCP bridge with streaming support. ![GitHub stars](https://img.shields.io/github/stars/agency-ai-solutions/openai-codex-mcp?style=flat-square)
 - [Leonard013/BigBrain](https://github.com/Leonard013/BigBrain) - MCP server that lets Claude Code talk to Codex (OpenAI) and Gemini (Google) CLIs for free. ![GitHub stars](https://img.shields.io/github/stars/Leonard013/BigBrain?style=flat-square)
 - [ching-kuo/claude-codex](https://github.com/ching-kuo/claude-codex) - Claude Code workflow integrating Codex as an MCP server - plan, implement, and review loops with smart routing. ![GitHub stars](https://img.shields.io/github/stars/ching-kuo/claude-codex?style=flat-square)
+- [x0doit/claude-codex-mcp](https://github.com/x0doit/claude-codex-mcp) - MCP server that lets Claude Code and Claude Desktop drive the Codex desktop app for image generation and edits with verified transparency, GIF/APNG animations, second opinions, and delegated tasks through your ChatGPT account (no API key). ![GitHub stars](https://img.shields.io/github/stars/x0doit/claude-codex-mcp?style=flat-square)
 
 ### General-Purpose MCP
 
