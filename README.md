@@ -187,6 +187,7 @@ Reusable instruction bundles in `SKILL.md` format. Place in `~/.codex/skills/` (
 - [aklofas/kicad-happy](https://github.com/aklofas/kicad-happy) - KiCad PCB design assistant. Proof that skills can go deep into niche domains. ![GitHub stars](https://img.shields.io/github/stars/aklofas/kicad-happy?style=flat-square)
 - [qtzx06/yolodex](https://github.com/qtzx06/yolodex) - Computer vision / YOLO model training workflow. ![GitHub stars](https://img.shields.io/github/stars/qtzx06/yolodex?style=flat-square)
 - [Frankieli123/grok-skill](https://github.com/Frankieli123/grok-skill) - Log analysis and pattern matching. Useful for debugging production issues. ![GitHub stars](https://img.shields.io/github/stars/Frankieli123/grok-skill?style=flat-square)
+- [francis-lhj1994/eu-einvoice-skill](https://github.com/francis-lhj1994/eu-einvoice-skill) - European EN 16931 B2B/B2G e-invoicing (XRechnung, Factur-X PDF/A-3b, Peppol), TypeCode 381 credit notes, EU VAT / GoBD archives, DATEV/FEC, and SEPA pain.001 / camt.053 automation via SKILL.md, CLI, and keyless 11-tool MCP. ![GitHub stars](https://img.shields.io/github/stars/francis-lhj1994/eu-einvoice-skill?style=flat-square)
 
 ## Plugins
 
