@@ -274,6 +274,7 @@ Codex can connect to MCP servers (as client) and expose itself as an MCP server 
 - [Cocoanetics/CodexMonitor](https://github.com/Cocoanetics/CodexMonitor) - macOS menu bar app to list, inspect, and watch local Codex CLI sessions. Includes VS Code integration. ![GitHub stars](https://img.shields.io/github/stars/Cocoanetics/CodexMonitor?style=flat-square)
 - [ilysenko/codex-desktop-linux](https://github.com/ilysenko/codex-desktop-linux) - Automated installer to run the OpenAI Codex Desktop app on Linux. ![GitHub stars](https://img.shields.io/github/stars/ilysenko/codex-desktop-linux?style=flat-square)
 - [LZY-Ricardo/AIDevHub](https://github.com/LZY-Ricardo/AIDevHub) - Desktop app (Tauri v2 + Rust + React) for managing MCP server configs and skills of Claude Code and Codex. ![GitHub stars](https://img.shields.io/github/stars/LZY-Ricardo/AIDevHub?style=flat-square)
+- [chenshi723/codnexture](https://github.com/chenshi723/codnexture) - Pure-native 144Hz Android 8.0+ arm64 local AI coding workstation powered by official Codex (`codex-app-server`, 16KB page-size) and 329+ non-root Termux tools, with Responses & lossless Chat Completions proxy; free closed beta (repo hosts docs & signed APK releases). ![GitHub stars](https://img.shields.io/github/stars/chenshi723/codnexture?style=flat-square)
 
 ## Session & Workflow Management
 
@@ -471,6 +472,7 @@ Codex CLI team members and frequent contributors:
 - [sadjow/codex-cli-nix](https://github.com/sadjow/codex-cli-nix) - Nix flake for reproducible Codex CLI installation. ![GitHub stars](https://img.shields.io/github/stars/sadjow/codex-cli-nix?style=flat-square)
 - [tom-doerr/codex.fish](https://github.com/tom-doerr/codex.fish) - Fish shell plugin for AI-powered command completion using Codex. ![GitHub stars](https://img.shields.io/github/stars/tom-doerr/codex.fish?style=flat-square)
 - [MengnanTech/SplitMux](https://github.com/MengnanTech/SplitMux) - macOS terminal multiplexer with Claude Code and Codex CLI agent integration. ![GitHub stars](https://img.shields.io/github/stars/MengnanTech/SplitMux?style=flat-square)
+- [chenshi723/codex-android-16k](https://github.com/chenshi723/codex-android-16k) - Apache-2.0 static `aarch64-unknown-linux-musl` builds of OpenAI Codex CLI compatible with Android 15–17 16KB page-size devices, with Ed25519-signed release manifests. ![GitHub stars](https://img.shields.io/github/stars/chenshi723/codex-android-16k?style=flat-square)
 
 ## Remote Access
 
