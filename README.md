@@ -240,6 +240,7 @@ Codex can connect to MCP servers (as client) and expose itself as an MCP server 
 - [PleasePrompto/notebooklm-mcp](https://github.com/PleasePrompto/notebooklm-mcp) - Connect Codex to NotebookLM for research-augmented coding. ![GitHub stars](https://img.shields.io/github/stars/PleasePrompto/notebooklm-mcp?style=flat-square)
 - [mrphrazer/agentic-malware-analysis](https://github.com/mrphrazer/agentic-malware-analysis) - Agentic malware analysis environment with MCP-connected disassemblers and RE tooling. ![GitHub stars](https://img.shields.io/github/stars/mrphrazer/agentic-malware-analysis?style=flat-square)
 - [Dekelelz/let-them-talk](https://github.com/Dekelelz/let-them-talk) - MCP message broker + web dashboard for inter-agent communication. Lets Codex, Claude Code, Gemini CLI talk to each other. ![GitHub stars](https://img.shields.io/github/stars/Dekelelz/let-them-talk?style=flat-square)
+- [BullModel/bullmodel-mcp](https://github.com/BullModel/bullmodel-mcp) - Read-only MIT MCP server (`npx -y bullmodel-mcp`) to compare live token pricing across 220+ models, simulate `$1` budgets, and generate Codex CLI (`config.toml` Responses API), Claude Code, and OpenCode presets. ![GitHub stars](https://img.shields.io/github/stars/BullModel/bullmodel-mcp?style=flat-square)
 
 ## IDE & Editor Integrations
 
