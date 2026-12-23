@@ -471,6 +471,7 @@ Codex CLI team members and frequent contributors:
 - [sadjow/codex-cli-nix](https://github.com/sadjow/codex-cli-nix) - Nix flake for reproducible Codex CLI installation. ![GitHub stars](https://img.shields.io/github/stars/sadjow/codex-cli-nix?style=flat-square)
 - [tom-doerr/codex.fish](https://github.com/tom-doerr/codex.fish) - Fish shell plugin for AI-powered command completion using Codex. ![GitHub stars](https://img.shields.io/github/stars/tom-doerr/codex.fish?style=flat-square)
 - [MengnanTech/SplitMux](https://github.com/MengnanTech/SplitMux) - macOS terminal multiplexer with Claude Code and Codex CLI agent integration. ![GitHub stars](https://img.shields.io/github/stars/MengnanTech/SplitMux?style=flat-square)
+- [defai-digital/akitty](https://github.com/defai-digital/akitty) - Native macOS terminal with detachable workspaces and an opt-in review sheet showing the command and pane for supported Codex CLI permission requests. ![GitHub stars](https://img.shields.io/github/stars/defai-digital/akitty?style=flat-square)
 
 ## Remote Access
 
