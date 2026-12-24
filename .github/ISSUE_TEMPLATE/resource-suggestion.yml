@@ -1,0 +1,80 @@
+name: Resource Suggestion
+description: Suggest a verified Codex CLI tool, skill, plugin, MCP server, or technical guide.
+title: "[Resource] "
+labels: ["resource-suggestion"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for suggesting a resource! Please read [CONTRIBUTING.md](https://github.com/RoggeOhta/awesome-codex-cli/blob/main/CONTRIBUTING.md) first.
+        GitHub repositories generally require **explicit Codex CLI documentation**, active maintenance (within 6 months), and **at least 10 stars** (or a clear unique Codex-native value).
+
+  - type: input
+    id: url
+    attributes:
+      label: Resource URL
+      description: Canonical GitHub repository URL or direct article/tool URL (no UTM or referral parameters).
+      placeholder: https://github.com/owner/repo
+    validations:
+      required: true
+
+  - type: dropdown
+    id: category
+    attributes:
+      label: Suggested Category
+      options:
+        - Official Resources
+        - Getting Started
+        - AGENTS.md Templates
+        - Subagents
+        - Skills
+        - Plugins
+        - Hooks
+        - MCP Servers
+        - IDE & Editor Integrations
+        - GUI & Desktop Apps
+        - Session & Workflow Management
+        - Model Providers & Proxies
+        - CI/CD & Automation
+        - Cross-Agent Tools
+        - Monitoring & Analytics
+        - Docker & Sandboxing
+        - Account & Auth
+        - Tutorials & Articles
+        - Videos & Podcasts
+        - Comparisons
+        - Shell & Terminal
+        - Remote Access
+    validations:
+      required: true
+
+  - type: input
+    id: codex_docs
+    attributes:
+      label: Link to Codex CLI Integration Docs
+      description: Direct link to the README section, skill file, or docs showing how this works specifically with Codex CLI.
+      placeholder: https://github.com/owner/repo#codex-cli
+    validations:
+      required: true
+
+  - type: textarea
+    id: summary
+    attributes:
+      label: One-sentence description & why it stands out
+      description: Explain what it does for Codex CLI users and how it differs from existing entries. Mention license and free/paid tiers if applicable.
+    validations:
+      required: true
+
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Verification Checklist
+      options:
+        - label: I searched README.md and confirmed this resource is not already listed.
+          required: true
+        - label: The project is actively maintained (committed within 6 months) and non-archived.
+          required: true
+        - label: For GitHub repos, it has at least 10 stars (or I explained why it merits an exception above).
+          required: true
+        - label: The URL contains no UTM/referral tracking parameters, and paid/closed-source status is clearly disclosed.
+          required: true

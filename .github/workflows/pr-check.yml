@@ -1,0 +1,53 @@
+name: PR Submission Check
+
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - "README.md"
+      - "scripts/check_readme.py"
+      - ".github/workflows/pr-check.yml"
+  push:
+    branches: [main]
+    paths:
+      - "README.md"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  awesome-lint:
+    name: Awesome Lint
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Run awesome-lint
+        run: npx --yes awesome-lint README.md
+
+  submission-check:
+    name: Submission Quality & Link Check
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Validate README and newly added repositories
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          if [ "${{ github.event_name }}" = "pull_request" ]; then
+            python3 scripts/check_readme.py --readme README.md --base-ref "${{ github.event.pull_request.base.sha }}"
+          else
+            python3 scripts/check_readme.py --readme README.md --strict-count
+          fi
