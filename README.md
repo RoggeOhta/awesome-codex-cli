@@ -132,6 +132,7 @@ Multi-agent orchestration with `.toml` definitions. Codex supports parallel fan-
 - [stevehuang0115/crewly](https://github.com/stevehuang0115/crewly) - Run Codex CLI, Claude Code, and Gemini CLI agents as a role-based team with task delegation and shared persistent memory. ![GitHub stars](https://img.shields.io/github/stars/stevehuang0115/crewly?style=flat-square)
 - [Suraj1235/open-dynamic-workflows](https://github.com/Suraj1235/open-dynamic-workflows) - Local-first dynamic multi-agent workflow engine with Codex plugin, MCP, and skill integration via `odw-daemon integrate codex`. ![GitHub stars](https://img.shields.io/github/stars/Suraj1235/open-dynamic-workflows?style=flat-square)
 - [jnopareboateng/codex-claude-subagents](https://github.com/jnopareboateng/codex-claude-subagents) - Spawn scoped, resumable Claude Code worker subagents directly from inside a Codex session with file-locked run ledgers. ![GitHub stars](https://img.shields.io/github/stars/jnopareboateng/codex-claude-subagents?style=flat-square)
+- [Atomheart-Father/BOXZ-Office](https://github.com/Atomheart-Father/BOXZ-Office) - Mac app and local service that connects Codex (through MCP) with Claude Code, OpenCode and three more coding agents, giving them lasting roles, messages and reviewed work records. ![GitHub stars](https://img.shields.io/github/stars/Atomheart-Father/BOXZ-Office?style=flat-square)
 
 ## Skills
 
