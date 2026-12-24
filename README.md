@@ -516,6 +516,7 @@ Tools that bridge Codex with other AI coding agents.
 - [Codex CLI Reference (turboai.dev)](https://www.turboai.dev/docs/codex) - Release-tracked unofficial Codex CLI reference generated from source: hooks, plugins, `config.toml` keys, sandbox modes, and environment variables.
 - [How to Stop Codex Reading .env Files (VariantGate)](https://variantgate.com/articles/stop-codex-reading-env-files) - Reproducible security walkthrough covering sandbox `.env` read behavior, permission profile `deny` rules, and remaining exposure vectors.
 - [Codex CLI on Windows: Install and Fix 'Not Recognized' (khadim.tech)](https://khadim.tech/blog/codex-windows) - Windows 11 walkthrough covering the PowerShell installer, PATH fixes, sandbox setup prompts, and the `/permissions` menu.
+- [lsszz2100/Codex_King](https://github.com/lsszz2100/Codex_King) - Korean 100-chapter Codex CLI guide from first install to a one-person SaaS: config.toml, AGENTS.md, MCP, Skills, Hooks, SDK. ![GitHub stars](https://img.shields.io/github/stars/lsszz2100/Codex_King?style=flat-square)
 
 ## Videos & Podcasts
 
