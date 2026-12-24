@@ -6,7 +6,7 @@
 
 <p align="center">
   <a href="https://github.com/RoggeOhta/awesome-codex-cli"><img src="https://img.shields.io/github/stars/RoggeOhta/awesome-codex-cli?style=social" alt="GitHub stars"></a>
-  <img src="https://img.shields.io/badge/resources-391-blue" alt="Resources">
+  <img src="https://img.shields.io/badge/resources-392-blue" alt="Resources">
   <a href="https://github.com/RoggeOhta/awesome-codex-cli/commits/main"><img src="https://img.shields.io/github/last-commit/RoggeOhta/awesome-codex-cli" alt="Last Commit"></a>
   <a href="https://github.com/RoggeOhta/awesome-codex-cli/pulls"><img src="https://img.shields.io/badge/PRs-welcome-brightgreen.svg" alt="PRs Welcome"></a>
   <img src="https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg" alt="License: CC0">
@@ -16,7 +16,7 @@
 
 Codex CLI is OpenAI's open-source terminal-based coding agent. It lets you use GPT models to write, refactor, debug, and reason about code directly from the command line - with sandboxed execution, multi-agent orchestration, MCP support, and a growing ecosystem of skills and plugins. Think of it as an AI pair programmer that lives in your terminal.
 
-**Why this list?** The Codex CLI ecosystem is fragmented across dozens of repos - subagents here, skills there, plugins somewhere else. This list consolidates **391 resources** into one place, organized by feature category, with opinionated descriptions so you know what's actually worth your time.
+**Why this list?** The Codex CLI ecosystem is fragmented across dozens of repos - subagents here, skills there, plugins somewhere else. This list consolidates **392 resources** into one place, organized by feature category, with opinionated descriptions so you know what's actually worth your time.
 
 **Looking for Claude Code or Gemini CLI?** Check the [comparison table](#codex-cli-vs-claude-code-vs-gemini-cli) below.
 
@@ -392,6 +392,7 @@ Codex supports `openai_base_url` for custom model providers. Use any OpenAI-comp
 - [vayungodara/cliproxy-rs](https://github.com/vayungodara/cliproxy-rs) - Single-binary Rust port of CLIProxyAPI routing DeepSeek, GLM, Kimi, and OpenRouter into Codex CLI with a built-in quota dashboard. ![GitHub stars](https://img.shields.io/github/stars/vayungodara/cliproxy-rs?style=flat-square)
 - [geeks-accelerator/ollama-herd](https://github.com/geeks-accelerator/ollama-herd) - Self-hosted OpenAI Responses API router distributing Codex CLI workloads across local Ollama and MLX instances on your LAN. ![GitHub stars](https://img.shields.io/github/stars/geeks-accelerator/ollama-herd?style=flat-square)
 - [miniLV/Jev-Auto-Router](https://github.com/miniLV/Jev-Auto-Router) - Turn-pinned model and reasoning-effort routing proxy built specifically for Codex CLI. ![GitHub stars](https://img.shields.io/github/stars/miniLV/Jev-Auto-Router?style=flat-square)
+- [raullenchai/Rapid-MLX](https://github.com/raullenchai/Rapid-MLX) - Apple-Silicon-native MLX inference server exposing OpenAI `/v1/responses` and `rapid-mlx launch codex` for local models without client adapters. ![GitHub stars](https://img.shields.io/github/stars/raullenchai/Rapid-MLX?style=flat-square)
 
 ## CI/CD & Automation
 

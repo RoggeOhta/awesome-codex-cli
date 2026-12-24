@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: OpenAI Codex CLI Official Discussions
+    url: https://github.com/openai/codex/discussions
+    about: Questions, bugs, or feature requests for OpenAI Codex CLI itself.
