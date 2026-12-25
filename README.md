@@ -95,6 +95,7 @@ Project-level instruction files that tell Codex how to work with your codebase -
 - [agentsmd/agents.md](https://github.com/agentsmd/agents.md) - The open AGENTS.md specification under Linux Foundation. 60k+ adopting projects. ![GitHub stars](https://img.shields.io/github/stars/agentsmd/agents.md?style=flat-square)
 - [Ischca/awesome-agents-md](https://github.com/Ischca/awesome-agents-md) - Curated list of real-world AGENTS.md files, templates, guides, and tools for Codex-based agents. ![GitHub stars](https://img.shields.io/github/stars/Ischca/awesome-agents-md?style=flat-square)
 - [danielrosehill/Agents.md-Templates](https://github.com/danielrosehill/Agents.md-Templates) - Collection of AGENTS.md templates following the standard suggested by OpenAI. ![GitHub stars](https://img.shields.io/github/stars/danielrosehill/Agents.md-Templates?style=flat-square)
+- [fainir/most-capable-agent-system-prompt](https://github.com/fainir/most-capable-agent-system-prompt) - A 74-line `AGENTS.md` of working rules (keep the plan in a file, test the real result, save the proof, ask before spending or publishing), plus a full prompt that has Codex build its own planning, memory and eval files. ![GitHub stars](https://img.shields.io/github/stars/fainir/most-capable-agent-system-prompt?style=flat-square)
 - [AGENTS.md vs CLAUDE.md (RigFit)](https://rigfit-harness.vercel.app/agents-md-vs-claude-md/) - Source-linked reference comparing how Codex CLI discovers and layers `AGENTS.md` and `AGENTS.override.md` against Claude Code, OpenCode, and Gemini CLI.
 
 ## Subagents
