@@ -249,6 +249,7 @@ User-defined shell scripts that run at specific points in the agentic loop. Requ
 - [GetSHIM/shim-cli](https://github.com/GetSHIM/shim-cli) - Local prompt hook and traffic inspector (`shim install codex`) that detects and masks secrets or PII before prompts leave your machine. ![GitHub stars](https://img.shields.io/github/stars/GetSHIM/shim-cli?style=flat-square)
 - [tech4242/aquaman](https://github.com/tech4242/aquaman) - Credential broker with a Codex PreToolUse hook (`aquaman init --agent codex`) injecting secrets from Keychain, 1Password, or Bitwarden without exposing keys. ![GitHub stars](https://img.shields.io/github/stars/tech4242/aquaman?style=flat-square)
 - [WhiteBite/dejavu-gates](https://github.com/WhiteBite/dejavu-gates) - Hook-based error gates for Codex CLI and other agents that detect recurring tool-call failures and block repeated mistakes. ![GitHub stars](https://img.shields.io/github/stars/WhiteBite/dejavu-gates?style=flat-square)
+- [kenryu42/cc-safety-net](https://github.com/kenryu42/cc-safety-net) - Codex PreToolUse hook (`npx -y cc-safety-net@latest install --codex`) that parses shell commands and blocks destructive git and filesystem operations and secret-file reads. ![GitHub stars](https://img.shields.io/github/stars/kenryu42/cc-safety-net?style=flat-square)
 
 ## MCP Servers
 
