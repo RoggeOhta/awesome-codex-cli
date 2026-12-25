@@ -584,6 +584,7 @@ Codex CLI team members and frequent contributors:
 - [MengnanTech/SplitMux](https://github.com/MengnanTech/SplitMux) - macOS terminal multiplexer with Claude Code and Codex CLI agent integration. ![GitHub stars](https://img.shields.io/github/stars/MengnanTech/SplitMux?style=flat-square)
 - [yuuichieguchi/Calyx](https://github.com/yuuichieguchi/Calyx) - Native macOS terminal built on libghostty for running and supervising parallel Codex CLI and other coding-agent panes. ![GitHub stars](https://img.shields.io/github/stars/yuuichieguchi/Calyx?style=flat-square)
 - [jonmosco/tmux-canopy](https://github.com/jonmosco/tmux-canopy) - Daemon-free tmux sidebar reading Codex hooks to show which agent panes are running or waiting for input. ![GitHub stars](https://img.shields.io/github/stars/jonmosco/tmux-canopy?style=flat-square)
+- [aduverger/lumiere](https://github.com/aduverger/lumiere) - Side-by-side terminal diff viewer with live two-way review threads for Codex CLI (includes built-in Codex skill via `lumiere skill setup`, Git/Jujutsu, multi-repo, and GitHub PRs). ![GitHub stars](https://img.shields.io/github/stars/aduverger/lumiere?style=flat-square)
 
 ## Remote Access
 
