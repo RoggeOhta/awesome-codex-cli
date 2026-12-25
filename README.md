@@ -233,6 +233,7 @@ Distributable bundles combining skills + app integrations + MCP servers. Defined
 - [Kanevry/session-orchestrator](https://github.com/Kanevry/session-orchestrator) - Workflow plugin for Codex CLI and Claude Code that plans from repository issues, runs scoped work in checked waves, and hands off session state. ![GitHub stars](https://img.shields.io/github/stars/Kanevry/session-orchestrator?style=flat-square)
 - [MetaMask/agent-skills](https://github.com/MetaMask/agent-skills) - Official MetaMask Agent Wallet plugin (`codex plugin marketplace add MetaMask/agent-skills`) giving Codex self-custodial wallet operations. ![GitHub stars](https://img.shields.io/github/stars/MetaMask/agent-skills?style=flat-square)
 - [Graphify-Labs/graphify-codex-plugin](https://github.com/Graphify-Labs/graphify-codex-plugin) - Code knowledge-graph plugin for Codex and ChatGPT providing symbol tracing, dependency impact checks, and shared team memory. ![GitHub stars](https://img.shields.io/github/stars/Graphify-Labs/graphify-codex-plugin?style=flat-square)
+- [lewis-hue/the-eye-citation-mcp](https://github.com/lewis-hue/the-eye-citation-mcp) - Zero-dependency MIT Codex plugin (`.codex-plugin/plugin.json`) and stdio MCP server for verifying academic DOIs, detecting retracted papers, auditing BibTeX/LaTeX/Markdown citations, and formatting APA 7th, IEEE, and BibTeX references via Crossref and OpenAlex. ![GitHub stars](https://img.shields.io/github/stars/lewis-hue/the-eye-citation-mcp?style=flat-square)
 
 ## Hooks
 
