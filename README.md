@@ -446,6 +446,7 @@ Tools that bridge Codex with other AI coding agents.
 - [aytzey/showagent](https://github.com/aytzey/showagent) - Terminal session picker that converts and transfers live conversation context natively between Codex, Claude Code, Gemini CLI, and OpenCode. ![GitHub stars](https://img.shields.io/github/stars/aytzey/showagent?style=flat-square)
 - [codecast-sh/codecast](https://github.com/codecast-sh/codecast) - Syncs Codex, Claude Code, and Cursor sessions across machines and switches active tasks mid-flight (`cast switch --agent codex`). ![GitHub stars](https://img.shields.io/github/stars/codecast-sh/codecast?style=flat-square)
 - [slash9494/ai-config-sync-manager](https://github.com/slash9494/ai-config-sync-manager) - Continuous, lossless bidirectional sync of rules, skills, agents, MCP servers, hooks, and permissions between Claude Code and Codex. ![GitHub stars](https://img.shields.io/github/stars/slash9494/ai-config-sync-manager?style=flat-square)
+- [LumioGames/LumioAgentSpec](https://github.com/LumioGames/LumioAgentSpec) - Spec-driven project framework storing shared rules, ADRs, task specs, and workflow skills in `.spec/` and `AGENTS.md` for seamless switching across Codex CLI, Claude Code, and Cursor. ![GitHub stars](https://img.shields.io/github/stars/LumioGames/LumioAgentSpec?style=flat-square)
 
 ## Monitoring & Analytics
 
