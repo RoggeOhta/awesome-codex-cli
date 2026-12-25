@@ -192,6 +192,7 @@ Reusable instruction bundles in `SKILL.md` format. Place in `~/.codex/skills/` (
 - [zilliztech/mfs](https://github.com/zilliztech/mfs) - Context harness skills (`npx skills add zilliztech/mfs -a codex`) giving Codex a unified file-like search interface across code, docs, databases, and SaaS tools. ![GitHub stars](https://img.shields.io/github/stars/zilliztech/mfs?style=flat-square)
 - [kiselas/every-frame-is-code](https://github.com/kiselas/every-frame-is-code) - Agent skill for Codex and Claude Code that builds Canvas 2D, WebGL, and Three.js motion graphics and renders them frame-by-frame to MP4. ![GitHub stars](https://img.shields.io/github/stars/kiselas/every-frame-is-code?style=flat-square)
 - [StochasticResult/cto-agent-team](https://github.com/StochasticResult/cto-agent-team) - Multi-role CTO, product manager, and engineering team skill for Codex with task routing, shared handoffs, and completion follow-up. ![GitHub stars](https://img.shields.io/github/stars/StochasticResult/cto-agent-team?style=flat-square)
+- [tt-a1i/archify](https://github.com/tt-a1i/archify) - Interactive and editable architecture diagram skill for Codex CLI (`--agent codex`) that turns ideas, Mermaid, or codebases into validated standalone HTML diagrams, one-page explainers, and PR diff walkthroughs. ![GitHub stars](https://img.shields.io/github/stars/tt-a1i/archify?style=flat-square)
 
 ### Skills Management
 
