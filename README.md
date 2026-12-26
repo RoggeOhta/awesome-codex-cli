@@ -293,6 +293,7 @@ Codex can connect to MCP servers (as client) and expose itself as an MCP server 
 - [ateymoori/oh-my-android](https://github.com/ateymoori/oh-my-android) - macOS Android Emulator and ADB control panel shipping an MCP server (`codex mcp add oh-my-android -- ohmyandroid-mcp`) for app inspection and control. ![GitHub stars](https://img.shields.io/github/stars/ateymoori/oh-my-android?style=flat-square)
 - [LambdaTest/embody](https://github.com/LambdaTest/embody) - Hosted MCP server (`codex mcp add embody`) and Apache-2.0 skills leasing real iOS/Android devices, simulators, and desktops to Codex; credit-based cloud usage. ![GitHub stars](https://img.shields.io/github/stars/LambdaTest/embody?style=flat-square)
 - [frankShan001/CutVoke](https://github.com/frankShan001/CutVoke) - Local-first desktop video editor with a built-in MCP server letting Codex edit multi-track timelines alongside you. ![GitHub stars](https://img.shields.io/github/stars/frankShan001/CutVoke?style=flat-square)
+- [arpitpatel25/ReadAnyDoc](https://github.com/arpitpatel25/ReadAnyDoc) - Apache-2.0 MCP server (`codex mcp add readanydoc -- readanydoc mcp`) giving Codex PDFs, scans, and forms as Markdown, plus schema-based field extraction with page citations; uses your own model API key. ![GitHub stars](https://img.shields.io/github/stars/arpitpatel25/ReadAnyDoc?style=flat-square)
 
 ## IDE & Editor Integrations
 
