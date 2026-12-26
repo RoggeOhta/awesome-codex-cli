@@ -447,6 +447,8 @@ Tools that bridge Codex with other AI coding agents.
 - [codecast-sh/codecast](https://github.com/codecast-sh/codecast) - Syncs Codex, Claude Code, and Cursor sessions across machines and switches active tasks mid-flight (`cast switch --agent codex`). ![GitHub stars](https://img.shields.io/github/stars/codecast-sh/codecast?style=flat-square)
 - [slash9494/ai-config-sync-manager](https://github.com/slash9494/ai-config-sync-manager) - Continuous, lossless bidirectional sync of rules, skills, agents, MCP servers, hooks, and permissions between Claude Code and Codex. ![GitHub stars](https://img.shields.io/github/stars/slash9494/ai-config-sync-manager?style=flat-square)
 
+- [alexsergivan/kwant](https://github.com/alexsergivan/kwant) - Self-hosted team of AI bots that runs your Codex, Claude or Grok CLI accounts in spaces, with handoffs, approvals and routines. ![GitHub stars](https://img.shields.io/github/stars/alexsergivan/kwant?style=flat-square)
+
 ## Monitoring & Analytics
 
 - [lorytek/PulseMeter](https://github.com/lorytek/PulseMeter) - Windows tray app showing Codex usage limits, reset credits, and local project usage estimates. ![GitHub stars](https://img.shields.io/github/stars/lorytek/PulseMeter?style=flat-square)
