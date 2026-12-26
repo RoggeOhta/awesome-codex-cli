@@ -393,6 +393,7 @@ Codex supports `openai_base_url` for custom model providers. Use any OpenAI-comp
 - [geeks-accelerator/ollama-herd](https://github.com/geeks-accelerator/ollama-herd) - Self-hosted OpenAI Responses API router distributing Codex CLI workloads across local Ollama and MLX instances on your LAN. ![GitHub stars](https://img.shields.io/github/stars/geeks-accelerator/ollama-herd?style=flat-square)
 - [miniLV/Jev-Auto-Router](https://github.com/miniLV/Jev-Auto-Router) - Turn-pinned model and reasoning-effort routing proxy built specifically for Codex CLI. ![GitHub stars](https://img.shields.io/github/stars/miniLV/Jev-Auto-Router?style=flat-square)
 - [raullenchai/Rapid-MLX](https://github.com/raullenchai/Rapid-MLX) - Apple-Silicon-native MLX inference server exposing OpenAI `/v1/responses` and `rapid-mlx launch codex` for local models without client adapters. ![GitHub stars](https://img.shields.io/github/stars/raullenchai/Rapid-MLX?style=flat-square)
+- [simonsxxs/shaouai-multi-protocol-api-kit](https://github.com/simonsxxs/shaouai-multi-protocol-api-kit) - Zero-dependency Python CLI (`aiapio-kit`) and `SKILL.md` that generates `~/.codex/config.toml` (`wire_api = "responses"`) and probes `/v1/models`, `/v1/chat/completions`, `/v1/messages`, and `/v1/responses` endpoints for any gateway. ![GitHub stars](https://img.shields.io/github/stars/simonsxxs/shaouai-multi-protocol-api-kit?style=flat-square)
 
 ## CI/CD & Automation
 
