@@ -6,7 +6,7 @@
 
 <p align="center">
   <a href="https://github.com/RoggeOhta/awesome-codex-cli"><img src="https://img.shields.io/github/stars/RoggeOhta/awesome-codex-cli?style=social" alt="GitHub stars"></a>
-  <img src="https://img.shields.io/badge/resources-392-blue" alt="Resources">
+  <img src="https://img.shields.io/badge/resources-411-blue" alt="Resources">
   <a href="https://github.com/RoggeOhta/awesome-codex-cli/commits/main"><img src="https://img.shields.io/github/last-commit/RoggeOhta/awesome-codex-cli" alt="Last Commit"></a>
   <a href="https://github.com/RoggeOhta/awesome-codex-cli/pulls"><img src="https://img.shields.io/badge/PRs-welcome-brightgreen.svg" alt="PRs Welcome"></a>
   <img src="https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg" alt="License: CC0">
@@ -16,7 +16,7 @@
 
 Codex CLI is OpenAI's open-source terminal-based coding agent. It lets you use GPT models to write, refactor, debug, and reason about code directly from the command line - with sandboxed execution, multi-agent orchestration, MCP support, and a growing ecosystem of skills and plugins. Think of it as an AI pair programmer that lives in your terminal.
 
-**Why this list?** The Codex CLI ecosystem is fragmented across dozens of repos - subagents here, skills there, plugins somewhere else. This list consolidates **392 resources** into one place, organized by feature category, with opinionated descriptions so you know what's actually worth your time.
+**Why this list?** The Codex CLI ecosystem is fragmented across dozens of repos - subagents here, skills there, plugins somewhere else. This list consolidates **411 resources** into one place, organized by feature category, with opinionated descriptions so you know what's actually worth your time.
 
 **Looking for Claude Code or Gemini CLI?** Check the [comparison table](#codex-cli-vs-claude-code-vs-gemini-cli) below.
 
@@ -96,6 +96,7 @@ Project-level instruction files that tell Codex how to work with your codebase -
 - [Ischca/awesome-agents-md](https://github.com/Ischca/awesome-agents-md) - Curated list of real-world AGENTS.md files, templates, guides, and tools for Codex-based agents. ![GitHub stars](https://img.shields.io/github/stars/Ischca/awesome-agents-md?style=flat-square)
 - [danielrosehill/Agents.md-Templates](https://github.com/danielrosehill/Agents.md-Templates) - Collection of AGENTS.md templates following the standard suggested by OpenAI. ![GitHub stars](https://img.shields.io/github/stars/danielrosehill/Agents.md-Templates?style=flat-square)
 - [AGENTS.md vs CLAUDE.md (RigFit)](https://rigfit-harness.vercel.app/agents-md-vs-claude-md/) - Source-linked reference comparing how Codex CLI discovers and layers `AGENTS.md` and `AGENTS.override.md` against Claude Code, OpenCode, and Gemini CLI.
+- [fainir/most-capable-agent-system-prompt](https://github.com/fainir/most-capable-agent-system-prompt) - A 74-line `AGENTS.md` of working rules (plan in a file, verify real results, save proof, ask before spending or publishing) plus a full bootstrap prompt for Codex. ![GitHub stars](https://img.shields.io/github/stars/fainir/most-capable-agent-system-prompt?style=flat-square)
 
 ## Subagents
 
@@ -132,6 +133,9 @@ Multi-agent orchestration with `.toml` definitions. Codex supports parallel fan-
 - [stevehuang0115/crewly](https://github.com/stevehuang0115/crewly) - Run Codex CLI, Claude Code, and Gemini CLI agents as a role-based team with task delegation and shared persistent memory. ![GitHub stars](https://img.shields.io/github/stars/stevehuang0115/crewly?style=flat-square)
 - [Suraj1235/open-dynamic-workflows](https://github.com/Suraj1235/open-dynamic-workflows) - Local-first dynamic multi-agent workflow engine with Codex plugin, MCP, and skill integration via `odw-daemon integrate codex`. ![GitHub stars](https://img.shields.io/github/stars/Suraj1235/open-dynamic-workflows?style=flat-square)
 - [jnopareboateng/codex-claude-subagents](https://github.com/jnopareboateng/codex-claude-subagents) - Spawn scoped, resumable Claude Code worker subagents directly from inside a Codex session with file-locked run ledgers. ![GitHub stars](https://img.shields.io/github/stars/jnopareboateng/codex-claude-subagents?style=flat-square)
+- [WispAgents/wisp](https://github.com/WispAgents/wisp) - Run parallel Codex CLI tasks (`wisp "..." --agent codex`) in isolated Git worktrees from a desktop app, phone, TUI, or CLI, with a Codex skill installer (`wisp skill install --agent codex`). ![GitHub stars](https://img.shields.io/github/stars/WispAgents/wisp?style=flat-square)
+- [ChesterRa/cccc](https://github.com/ChesterRa/cccc) - Group-chat orchestrator for Codex CLI and other coding agents on a local daemon with an append-only ledger, delivery/read tracking, and `cccc sessions enable --runtime codex`. ![GitHub stars](https://img.shields.io/github/stars/ChesterRa/cccc?style=flat-square)
+- [Atomheart-Father/BOXZ-Office](https://github.com/Atomheart-Father/BOXZ-Office) - macOS 14+ app and local MCP/mail-queue service (`npx boxz-office`) connecting Codex Desktop with Claude Code, OpenCode, Pi, Antigravity, and DeepSeek Harness in lasting roles. ![GitHub stars](https://img.shields.io/github/stars/Atomheart-Father/BOXZ-Office?style=flat-square)
 
 ## Skills
 
@@ -154,6 +158,7 @@ Reusable instruction bundles in `SKILL.md` format. Place in `~/.codex/skills/` (
 - [gmh5225/awesome-skills](https://github.com/gmh5225/awesome-skills) - Curated list of agent skills and tools for Claude Code, Codex, Gemini CLI, GitHub Copilot, and more. ![GitHub stars](https://img.shields.io/github/stars/gmh5225/awesome-skills?style=flat-square)
 - [zhuyansen/agent-skills-hub](https://github.com/zhuyansen/agent-skills-hub) - Open-source directory indexing Codex skills, Claude skills, and MCP servers with automated security grading. ![GitHub stars](https://img.shields.io/github/stars/zhuyansen/agent-skills-hub?style=flat-square)
 - [omagents/omagents](https://github.com/omagents/omagents) - Codex toolkit (`npx @omagents/omagents-codex`) bundling reusable skills, MCP configurations, deep research workflows, and background subagents. ![GitHub stars](https://img.shields.io/github/stars/omagents/omagents?style=flat-square)
+- [wondelai/skills](https://github.com/wondelai/skills) - Codex plugin and skill collections (`codex plugin marketplace add wondelai/skills`) applying frameworks from product, design, and engineering books. ![GitHub stars](https://img.shields.io/github/stars/wondelai/skills?style=flat-square)
 
 ### Specialized Skills
 
@@ -192,6 +197,7 @@ Reusable instruction bundles in `SKILL.md` format. Place in `~/.codex/skills/` (
 - [zilliztech/mfs](https://github.com/zilliztech/mfs) - Context harness skills (`npx skills add zilliztech/mfs -a codex`) giving Codex a unified file-like search interface across code, docs, databases, and SaaS tools. ![GitHub stars](https://img.shields.io/github/stars/zilliztech/mfs?style=flat-square)
 - [kiselas/every-frame-is-code](https://github.com/kiselas/every-frame-is-code) - Agent skill for Codex and Claude Code that builds Canvas 2D, WebGL, and Three.js motion graphics and renders them frame-by-frame to MP4. ![GitHub stars](https://img.shields.io/github/stars/kiselas/every-frame-is-code?style=flat-square)
 - [StochasticResult/cto-agent-team](https://github.com/StochasticResult/cto-agent-team) - Multi-role CTO, product manager, and engineering team skill for Codex with task routing, shared handoffs, and completion follow-up. ![GitHub stars](https://img.shields.io/github/stars/StochasticResult/cto-agent-team?style=flat-square)
+- [tt-a1i/archify](https://github.com/tt-a1i/archify) - Interactive architecture diagram skill for Codex CLI (`--agent codex`) turning ideas, docs, or codebases into validated standalone HTML diagrams and PR walkthroughs. ![GitHub stars](https://img.shields.io/github/stars/tt-a1i/archify?style=flat-square)
 
 ### Skills Management
 
@@ -233,6 +239,7 @@ Distributable bundles combining skills + app integrations + MCP servers. Defined
 - [Kanevry/session-orchestrator](https://github.com/Kanevry/session-orchestrator) - Workflow plugin for Codex CLI and Claude Code that plans from repository issues, runs scoped work in checked waves, and hands off session state. ![GitHub stars](https://img.shields.io/github/stars/Kanevry/session-orchestrator?style=flat-square)
 - [MetaMask/agent-skills](https://github.com/MetaMask/agent-skills) - Official MetaMask Agent Wallet plugin (`codex plugin marketplace add MetaMask/agent-skills`) giving Codex self-custodial wallet operations. ![GitHub stars](https://img.shields.io/github/stars/MetaMask/agent-skills?style=flat-square)
 - [Graphify-Labs/graphify-codex-plugin](https://github.com/Graphify-Labs/graphify-codex-plugin) - Code knowledge-graph plugin for Codex and ChatGPT providing symbol tracing, dependency impact checks, and shared team memory. ![GitHub stars](https://img.shields.io/github/stars/Graphify-Labs/graphify-codex-plugin?style=flat-square)
+- [vishalhabib99/mcp-doctor](https://github.com/vishalhabib99/mcp-doctor) - Codex plugin (`codex plugin marketplace add vishalhabib99/mcp-doctor`) and CLI that checks, lints, and repairs broken MCP server configs in `~/.codex/config.toml`. ![GitHub stars](https://img.shields.io/github/stars/vishalhabib99/mcp-doctor?style=flat-square)
 
 ## Hooks
 
@@ -249,6 +256,7 @@ User-defined shell scripts that run at specific points in the agentic loop. Requ
 - [GetSHIM/shim-cli](https://github.com/GetSHIM/shim-cli) - Local prompt hook and traffic inspector (`shim install codex`) that detects and masks secrets or PII before prompts leave your machine. ![GitHub stars](https://img.shields.io/github/stars/GetSHIM/shim-cli?style=flat-square)
 - [tech4242/aquaman](https://github.com/tech4242/aquaman) - Credential broker with a Codex PreToolUse hook (`aquaman init --agent codex`) injecting secrets from Keychain, 1Password, or Bitwarden without exposing keys. ![GitHub stars](https://img.shields.io/github/stars/tech4242/aquaman?style=flat-square)
 - [WhiteBite/dejavu-gates](https://github.com/WhiteBite/dejavu-gates) - Hook-based error gates for Codex CLI and other agents that detect recurring tool-call failures and block repeated mistakes. ![GitHub stars](https://img.shields.io/github/stars/WhiteBite/dejavu-gates?style=flat-square)
+- [kenryu42/cc-safety-net](https://github.com/kenryu42/cc-safety-net) - Codex PreToolUse hook and `.codex-plugin/` guard blocking destructive Git/filesystem commands and sensitive-file reads before execution. ![GitHub stars](https://img.shields.io/github/stars/kenryu42/cc-safety-net?style=flat-square)
 
 ## MCP Servers
 
@@ -273,6 +281,7 @@ Codex can connect to MCP servers (as client) and expose itself as an MCP server 
 - [wuisabel-gif/MemWhale](https://github.com/wuisabel-gif/MemWhale) - Local-first SQLite terminal memory MCP server recording commands, output, errors, and working fixes for Codex CLI. ![GitHub stars](https://img.shields.io/github/stars/wuisabel-gif/MemWhale?style=flat-square)
 - [cocoindex-io/cocomem](https://github.com/cocoindex-io/cocomem) - Session-log memory MCP server indexing `~/.codex/sessions` and `archived_sessions` so Codex can search its own past runs. ![GitHub stars](https://img.shields.io/github/stars/cocoindex-io/cocomem?style=flat-square)
 - [hjqcan/GoodMemory](https://github.com/hjqcan/GoodMemory) - Local-first SQLite memory layer for Codex CLI combining managed recall hooks with read-only MCP inspection and opt-in writeback. ![GitHub stars](https://img.shields.io/github/stars/hjqcan/GoodMemory?style=flat-square)
+- [bartlomein/oko](https://github.com/bartlomein/oko) - Local Rust code-search CLI and MCP server (`oko setup --client codex`) that indexes and retrieves relevant repo context on each Codex prompt. ![GitHub stars](https://img.shields.io/github/stars/bartlomein/oko?style=flat-square)
 
 ### Codex as MCP Server
 
@@ -293,6 +302,8 @@ Codex can connect to MCP servers (as client) and expose itself as an MCP server 
 - [ateymoori/oh-my-android](https://github.com/ateymoori/oh-my-android) - macOS Android Emulator and ADB control panel shipping an MCP server (`codex mcp add oh-my-android -- ohmyandroid-mcp`) for app inspection and control. ![GitHub stars](https://img.shields.io/github/stars/ateymoori/oh-my-android?style=flat-square)
 - [LambdaTest/embody](https://github.com/LambdaTest/embody) - Hosted MCP server (`codex mcp add embody`) and Apache-2.0 skills leasing real iOS/Android devices, simulators, and desktops to Codex; credit-based cloud usage. ![GitHub stars](https://img.shields.io/github/stars/LambdaTest/embody?style=flat-square)
 - [frankShan001/CutVoke](https://github.com/frankShan001/CutVoke) - Local-first desktop video editor with a built-in MCP server letting Codex edit multi-track timelines alongside you. ![GitHub stars](https://img.shields.io/github/stars/frankShan001/CutVoke?style=flat-square)
+- [arpitpatel25/ReadAnyDoc](https://github.com/arpitpatel25/ReadAnyDoc) - Apache-2.0 document-parsing MCP server (`codex mcp add readanydoc -- readanydoc mcp`) converting PDFs, scans, and forms into Markdown and cited structured data using your own API key. ![GitHub stars](https://img.shields.io/github/stars/arpitpatel25/ReadAnyDoc?style=flat-square)
+- [shiyue1250/nuttle](https://github.com/shiyue1250/nuttle) - Local-first AGPL-3.0 desktop context library with a local MCP server (`[mcp_servers.nuttle]` in `~/.codex/config.toml`) letting Codex query browsed threads, chats, transcripts, and files with source citations; sync/mobile/web services are closed-source. ![GitHub stars](https://img.shields.io/github/stars/shiyue1250/nuttle?style=flat-square)
 
 ## IDE & Editor Integrations
 
@@ -340,6 +351,9 @@ Codex can connect to MCP servers (as client) and expose itself as an MCP server 
 - [CCDawn/Codex-Dynamic-Skin](https://github.com/CCDawn/Codex-Dynamic-Skin) - Themes, static, and live video wallpapers for the OpenAI Codex Desktop app via local CDP injection. ![GitHub stars](https://img.shields.io/github/stars/CCDawn/Codex-Dynamic-Skin?style=flat-square)
 - [joexk1/JoeBro](https://github.com/joexk1/JoeBro) - Native GPLv3 macOS workspace and iPhone companion for Codex, Claude Code, and OpenCode with shared memory and scheduled Night Shift runs. ![GitHub stars](https://img.shields.io/github/stars/joexk1/JoeBro?style=flat-square)
 - [Threadlines/threadlines](https://github.com/Threadlines/threadlines) - Open-source agentic development environment for running parallel Codex, Claude Code, and other coding-agent threads. ![GitHub stars](https://img.shields.io/github/stars/Threadlines/threadlines?style=flat-square)
+- [hebbianai/dure](https://github.com/hebbianai/dure) - Apache-2.0 desktop, CLI, and iPhone workspace for running Codex CLI alongside other coding agents with isolated `CODEX_HOME` multi-account profiles, lead-to-worker teams, and SSH support. ![GitHub stars](https://img.shields.io/github/stars/hebbianai/dure?style=flat-square)
+- [chenshi723/codnexture](https://github.com/chenshi723/codnexture) - Native Android 8.0+ ARM64 workstation running official `codex-app-server` (16KB page-size kernel, no root or PRoot) with a Termux toolchain; AGPL-3.0 source hosted in `chenshi723/hachineo`. ![GitHub stars](https://img.shields.io/github/stars/chenshi723/codnexture?style=flat-square)
+- [fertile-org/coppice](https://github.com/fertile-org/coppice) - Local-first Apache-2.0 desktop board for running signed-in Codex CLI (`0.163.0+`) alongside other coding agents in isolated Git worktrees with plan approval and inline diff review. ![GitHub stars](https://img.shields.io/github/stars/fertile-org/coppice?style=flat-square)
 
 ## Session & Workflow Management
 
@@ -446,6 +460,8 @@ Tools that bridge Codex with other AI coding agents.
 - [aytzey/showagent](https://github.com/aytzey/showagent) - Terminal session picker that converts and transfers live conversation context natively between Codex, Claude Code, Gemini CLI, and OpenCode. ![GitHub stars](https://img.shields.io/github/stars/aytzey/showagent?style=flat-square)
 - [codecast-sh/codecast](https://github.com/codecast-sh/codecast) - Syncs Codex, Claude Code, and Cursor sessions across machines and switches active tasks mid-flight (`cast switch --agent codex`). ![GitHub stars](https://img.shields.io/github/stars/codecast-sh/codecast?style=flat-square)
 - [slash9494/ai-config-sync-manager](https://github.com/slash9494/ai-config-sync-manager) - Continuous, lossless bidirectional sync of rules, skills, agents, MCP servers, hooks, and permissions between Claude Code and Codex. ![GitHub stars](https://img.shields.io/github/stars/slash9494/ai-config-sync-manager?style=flat-square)
+- [alexsergivan/kwant](https://github.com/alexsergivan/kwant) - Self-hosted AGPL-3.0 multi-bot team workspace running Codex (`KWNT_CLIS=claude,codex`, `codex login --device-auth`), Claude, and Grok CLI accounts with handoffs, approvals, and schedules. ![GitHub stars](https://img.shields.io/github/stars/alexsergivan/kwant?style=flat-square)
+- [LumioGames/LumioAgentSpec](https://github.com/LumioGames/LumioAgentSpec) - Spec-driven `.spec/` and `AGENTS.md` project framework installable via `npx plugins add LumioGames/LumioAgentSpec` for switching across Codex CLI and other agents (`/lumio:init` scaffolding is currently Claude Code-only). ![GitHub stars](https://img.shields.io/github/stars/LumioGames/LumioAgentSpec?style=flat-square)
 
 ## Monitoring & Analytics
 
@@ -466,6 +482,7 @@ Tools that bridge Codex with other AI coding agents.
 - [Necmttn/ax](https://github.com/Necmttn/ax) - Local-first agent experience and telemetry graph over Codex and Claude Code history with cost, skill/hook, and recall views. ![GitHub stars](https://img.shields.io/github/stars/Necmttn/ax?style=flat-square)
 - [poweruserz/OpenTokenUsage](https://github.com/poweruserz/OpenTokenUsage) - Windows 11 tray and taskbar monitor tracking live Codex and Claude Code sessions, weekly/5-hour limits, pace, and project costs. ![GitHub stars](https://img.shields.io/github/stars/poweruserz/OpenTokenUsage?style=flat-square)
 - [jeongwookie/WhereMyTokens](https://github.com/jeongwookie/WhereMyTokens) - Local-first Windows tray monitor for Codex and Claude Code token usage, cache efficiency, costs, and rate limits. ![GitHub stars](https://img.shields.io/github/stars/jeongwookie/WhereMyTokens?style=flat-square)
+- [sarthwa8/penny](https://github.com/sarthwa8/penny) - Local MIT CLI reading `~/.codex/sessions` (`CODEX_HOME`) for Codex usage and plan limits, line-level AI blame, `AGENTS.md` notes, and cross-agent handoffs (`penny pickup --to codex`). ![GitHub stars](https://img.shields.io/github/stars/sarthwa8/penny?style=flat-square)
 
 ## Docker & Sandboxing
 
@@ -516,6 +533,7 @@ Tools that bridge Codex with other AI coding agents.
 - [Codex CLI Reference (turboai.dev)](https://www.turboai.dev/docs/codex) - Release-tracked unofficial Codex CLI reference generated from source: hooks, plugins, `config.toml` keys, sandbox modes, and environment variables.
 - [How to Stop Codex Reading .env Files (VariantGate)](https://variantgate.com/articles/stop-codex-reading-env-files) - Reproducible security walkthrough covering sandbox `.env` read behavior, permission profile `deny` rules, and remaining exposure vectors.
 - [Codex CLI on Windows: Install and Fix 'Not Recognized' (khadim.tech)](https://khadim.tech/blog/codex-windows) - Windows 11 walkthrough covering the PowerShell installer, PATH fixes, sandbox setup prompts, and the `/permissions` menu.
+- [lsszz2100/Codex_King](https://github.com/lsszz2100/Codex_King) - Korean Codex CLI guide (`GPT & Codex 100`) progressing from installation to a one-person SaaS, covering `config.toml`, `AGENTS.md`, MCP, Skills, Hooks, and the SDK. ![GitHub stars](https://img.shields.io/github/stars/lsszz2100/Codex_King?style=flat-square)
 
 ## Videos & Podcasts
 
@@ -584,6 +602,7 @@ Codex CLI team members and frequent contributors:
 - [MengnanTech/SplitMux](https://github.com/MengnanTech/SplitMux) - macOS terminal multiplexer with Claude Code and Codex CLI agent integration. ![GitHub stars](https://img.shields.io/github/stars/MengnanTech/SplitMux?style=flat-square)
 - [yuuichieguchi/Calyx](https://github.com/yuuichieguchi/Calyx) - Native macOS terminal built on libghostty for running and supervising parallel Codex CLI and other coding-agent panes. ![GitHub stars](https://img.shields.io/github/stars/yuuichieguchi/Calyx?style=flat-square)
 - [jonmosco/tmux-canopy](https://github.com/jonmosco/tmux-canopy) - Daemon-free tmux sidebar reading Codex hooks to show which agent panes are running or waiting for input. ![GitHub stars](https://img.shields.io/github/stars/jonmosco/tmux-canopy?style=flat-square)
+- [aduverger/lumiere](https://github.com/aduverger/lumiere) - Terminal diff viewer with live two-way review threads for Codex CLI, including a built-in Codex skill installer (`lumiere skill setup`) for Git, Jujutsu, and GitHub PRs. ![GitHub stars](https://img.shields.io/github/stars/aduverger/lumiere?style=flat-square)
 
 ## Remote Access
 
