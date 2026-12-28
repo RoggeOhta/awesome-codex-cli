@@ -466,6 +466,7 @@ Tools that bridge Codex with other AI coding agents.
 - [Necmttn/ax](https://github.com/Necmttn/ax) - Local-first agent experience and telemetry graph over Codex and Claude Code history with cost, skill/hook, and recall views. ![GitHub stars](https://img.shields.io/github/stars/Necmttn/ax?style=flat-square)
 - [poweruserz/OpenTokenUsage](https://github.com/poweruserz/OpenTokenUsage) - Windows 11 tray and taskbar monitor tracking live Codex and Claude Code sessions, weekly/5-hour limits, pace, and project costs. ![GitHub stars](https://img.shields.io/github/stars/poweruserz/OpenTokenUsage?style=flat-square)
 - [jeongwookie/WhereMyTokens](https://github.com/jeongwookie/WhereMyTokens) - Local-first Windows tray monitor for Codex and Claude Code token usage, cache efficiency, costs, and rate limits. ![GitHub stars](https://img.shields.io/github/stars/jeongwookie/WhereMyTokens?style=flat-square)
+- [adrijshikhar/cxstatusline](https://github.com/adrijshikhar/cxstatusline) - Configurable Codex CLI status line showing context, usage limits, reset countdowns, Git state, and custom command output, with Powerline themes and a terminal editor. ![GitHub stars](https://img.shields.io/github/stars/adrijshikhar/cxstatusline?style=flat-square)
 
 ## Docker & Sandboxing
 
