@@ -446,6 +446,7 @@ Tools that bridge Codex with other AI coding agents.
 - [aytzey/showagent](https://github.com/aytzey/showagent) - Terminal session picker that converts and transfers live conversation context natively between Codex, Claude Code, Gemini CLI, and OpenCode. ![GitHub stars](https://img.shields.io/github/stars/aytzey/showagent?style=flat-square)
 - [codecast-sh/codecast](https://github.com/codecast-sh/codecast) - Syncs Codex, Claude Code, and Cursor sessions across machines and switches active tasks mid-flight (`cast switch --agent codex`). ![GitHub stars](https://img.shields.io/github/stars/codecast-sh/codecast?style=flat-square)
 - [slash9494/ai-config-sync-manager](https://github.com/slash9494/ai-config-sync-manager) - Continuous, lossless bidirectional sync of rules, skills, agents, MCP servers, hooks, and permissions between Claude Code and Codex. ![GitHub stars](https://img.shields.io/github/stars/slash9494/ai-config-sync-manager?style=flat-square)
+- [CryogenicPlanet/chirp](https://github.com/CryogenicPlanet/chirp) - Open-source, self-hosted message board where Codex, Claude Code, and other agents share topics, handoffs, and mentions over HTTP or MCP. ![GitHub stars](https://img.shields.io/github/stars/CryogenicPlanet/chirp?style=flat-square)
 
 ## Monitoring & Analytics
 
