@@ -340,6 +340,7 @@ Codex can connect to MCP servers (as client) and expose itself as an MCP server 
 - [CCDawn/Codex-Dynamic-Skin](https://github.com/CCDawn/Codex-Dynamic-Skin) - Themes, static, and live video wallpapers for the OpenAI Codex Desktop app via local CDP injection. ![GitHub stars](https://img.shields.io/github/stars/CCDawn/Codex-Dynamic-Skin?style=flat-square)
 - [joexk1/JoeBro](https://github.com/joexk1/JoeBro) - Native GPLv3 macOS workspace and iPhone companion for Codex, Claude Code, and OpenCode with shared memory and scheduled Night Shift runs. ![GitHub stars](https://img.shields.io/github/stars/joexk1/JoeBro?style=flat-square)
 - [Threadlines/threadlines](https://github.com/Threadlines/threadlines) - Open-source agentic development environment for running parallel Codex, Claude Code, and other coding-agent threads. ![GitHub stars](https://img.shields.io/github/stars/Threadlines/threadlines?style=flat-square)
+- [MoatCast/assieme](https://github.com/MoatCast/assieme) - Open-source macOS app that runs Codex CLI and Claude Code agents as one team in separate Git worktrees, with a read-only reviewer, tests before a merge, and a plugin to start and follow teams from a Codex session. ![GitHub stars](https://img.shields.io/github/stars/MoatCast/assieme?style=flat-square)
 
 ## Session & Workflow Management
 
