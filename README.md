@@ -233,6 +233,7 @@ Distributable bundles combining skills + app integrations + MCP servers. Defined
 - [Kanevry/session-orchestrator](https://github.com/Kanevry/session-orchestrator) - Workflow plugin for Codex CLI and Claude Code that plans from repository issues, runs scoped work in checked waves, and hands off session state. ![GitHub stars](https://img.shields.io/github/stars/Kanevry/session-orchestrator?style=flat-square)
 - [MetaMask/agent-skills](https://github.com/MetaMask/agent-skills) - Official MetaMask Agent Wallet plugin (`codex plugin marketplace add MetaMask/agent-skills`) giving Codex self-custodial wallet operations. ![GitHub stars](https://img.shields.io/github/stars/MetaMask/agent-skills?style=flat-square)
 - [Graphify-Labs/graphify-codex-plugin](https://github.com/Graphify-Labs/graphify-codex-plugin) - Code knowledge-graph plugin for Codex and ChatGPT providing symbol tracing, dependency impact checks, and shared team memory. ![GitHub stars](https://img.shields.io/github/stars/Graphify-Labs/graphify-codex-plugin?style=flat-square)
+- [dimitar-grigorov/mcp-file-tools](https://github.com/dimitar-grigorov/mcp-file-tools) - Codex plugin and MCP server for searching and editing files in legacy encodings such as Windows-1251, GBK, and Shift_JIS, keeping each file's encoding, BOM, and line endings. ![GitHub stars](https://img.shields.io/github/stars/dimitar-grigorov/mcp-file-tools?style=flat-square)
 
 ## Hooks
 
