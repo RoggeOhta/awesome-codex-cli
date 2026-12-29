@@ -139,6 +139,7 @@ Reusable instruction bundles in `SKILL.md` format. Place in `~/.codex/skills/` (
 
 ### Collections
 
+- [rankinpublic-agents](https://github.com/sonnet35/rankinpublic-agents) - Zero-auth agent skill & Streamable HTTP MCP server (`https://rankinpublic.xyz/api/mcp`) to submit SaaS/AI products to RankInPublic (DR 55) and verify permanent dofollow backlinks.
 - [composio-community/awesome-codex-skills](https://github.com/composio-community/awesome-codex-skills) - Community collection of practical Codex skills for development, productivity, and SaaS workflows. ![GitHub stars](https://img.shields.io/github/stars/composio-community/awesome-codex-skills?style=flat-square)
 - [heilcheng/awesome-agent-skills](https://github.com/heilcheng/awesome-agent-skills) - Cross-platform skills that work in Codex, Claude Code, and Gemini CLI. ![GitHub stars](https://img.shields.io/github/stars/heilcheng/awesome-agent-skills?style=flat-square)
 - [Prat011/awesome-llm-skills](https://github.com/Prat011/awesome-llm-skills) - Platform-agnostic skills organized by use case. ![GitHub stars](https://img.shields.io/github/stars/Prat011/awesome-llm-skills?style=flat-square)
