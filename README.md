@@ -154,6 +154,7 @@ Reusable instruction bundles in `SKILL.md` format. Place in `~/.codex/skills/` (
 - [gmh5225/awesome-skills](https://github.com/gmh5225/awesome-skills) - Curated list of agent skills and tools for Claude Code, Codex, Gemini CLI, GitHub Copilot, and more. ![GitHub stars](https://img.shields.io/github/stars/gmh5225/awesome-skills?style=flat-square)
 - [zhuyansen/agent-skills-hub](https://github.com/zhuyansen/agent-skills-hub) - Open-source directory indexing Codex skills, Claude skills, and MCP servers with automated security grading. ![GitHub stars](https://img.shields.io/github/stars/zhuyansen/agent-skills-hub?style=flat-square)
 - [omagents/omagents](https://github.com/omagents/omagents) - Codex toolkit (`npx @omagents/omagents-codex`) bundling reusable skills, MCP configurations, deep research workflows, and background subagents. ![GitHub stars](https://img.shields.io/github/stars/omagents/omagents?style=flat-square)
+- [iuliandita/skills](https://github.com/iuliandita/skills) - 40 task skills for infrastructure, Linux, security, and code review that install individually with a Codex CLI target (`--tool codex`). ![GitHub stars](https://img.shields.io/github/stars/iuliandita/skills?style=flat-square)
 
 ### Specialized Skills
 
