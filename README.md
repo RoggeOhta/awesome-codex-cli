@@ -214,6 +214,7 @@ Reusable instruction bundles in `SKILL.md` format. Place in `~/.codex/skills/` (
 - [linhay/harmony-next.skills](https://github.com/linhay/harmony-next.skills) - Offline HarmonyOS NEXT developer skill library for Codex covering ArkTS/ArkUI APIs, NDK, and DevEco Studio emulator automation. ![GitHub stars](https://img.shields.io/github/stars/linhay/harmony-next.skills?style=flat-square)
 - [hanhuark/mechanical-engineering-research-skill](https://github.com/hanhuark/mechanical-engineering-research-skill) - Thermal-fluid mechanical engineering research skill suite for manuscripts, proposals, figures, and analysis in OpenAI Codex. ![GitHub stars](https://img.shields.io/github/stars/hanhuark/mechanical-engineering-research-skill?style=flat-square)
 - [Erfouni/solidworks-GPT-plugin](https://github.com/Erfouni/solidworks-GPT-plugin) - Installable Codex plugin for knowledge-backed SolidWorks CAD design and validation workflows. ![GitHub stars](https://img.shields.io/github/stars/Erfouni/solidworks-GPT-plugin?style=flat-square)
+- [AlbertAZ1992/every-landmark](https://github.com/AlbertAZ1992/every-landmark) - Procedural low-poly 3D city landmark builder skill (`near.glb` & `far.glb`) with a zero-dependency Node.js 22 compiler, 42 reviewed models across 31 cities, and public rights-review workflow.
 
 ## Plugins
 
