@@ -214,6 +214,7 @@ Reusable instruction bundles in `SKILL.md` format. Place in `~/.codex/skills/` (
 - [linhay/harmony-next.skills](https://github.com/linhay/harmony-next.skills) - Offline HarmonyOS NEXT developer skill library for Codex covering ArkTS/ArkUI APIs, NDK, and DevEco Studio emulator automation. ![GitHub stars](https://img.shields.io/github/stars/linhay/harmony-next.skills?style=flat-square)
 - [hanhuark/mechanical-engineering-research-skill](https://github.com/hanhuark/mechanical-engineering-research-skill) - Thermal-fluid mechanical engineering research skill suite for manuscripts, proposals, figures, and analysis in OpenAI Codex. ![GitHub stars](https://img.shields.io/github/stars/hanhuark/mechanical-engineering-research-skill?style=flat-square)
 - [Erfouni/solidworks-GPT-plugin](https://github.com/Erfouni/solidworks-GPT-plugin) - Installable Codex plugin for knowledge-backed SolidWorks CAD design and validation workflows. ![GitHub stars](https://img.shields.io/github/stars/Erfouni/solidworks-GPT-plugin?style=flat-square)
+- [gdfsdjj145/awesome-game-skill](https://github.com/gdfsdjj145/awesome-game-skill) - MIT-licensed game-development skills and OpenAI plugin manifest (`npx skills add gdfsdjj145/awesome-game-skill -a codex`) for combat feel, platformer physics, shaders, and 1-PNG character animation pipelines across Web, Godot 4, and Unity, paired with free interactive 60fps browser sandboxes (optional paid Pro source kits sold separately). ![GitHub stars](https://img.shields.io/github/stars/gdfsdjj145/awesome-game-skill?style=flat-square)
 
 ## Plugins
 
