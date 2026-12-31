@@ -293,6 +293,7 @@ Codex can connect to MCP servers (as client) and expose itself as an MCP server 
 - [ateymoori/oh-my-android](https://github.com/ateymoori/oh-my-android) - macOS Android Emulator and ADB control panel shipping an MCP server (`codex mcp add oh-my-android -- ohmyandroid-mcp`) for app inspection and control. ![GitHub stars](https://img.shields.io/github/stars/ateymoori/oh-my-android?style=flat-square)
 - [LambdaTest/embody](https://github.com/LambdaTest/embody) - Hosted MCP server (`codex mcp add embody`) and Apache-2.0 skills leasing real iOS/Android devices, simulators, and desktops to Codex; credit-based cloud usage. ![GitHub stars](https://img.shields.io/github/stars/LambdaTest/embody?style=flat-square)
 - [frankShan001/CutVoke](https://github.com/frankShan001/CutVoke) - Local-first desktop video editor with a built-in MCP server letting Codex edit multi-track timelines alongside you. ![GitHub stars](https://img.shields.io/github/stars/frankShan001/CutVoke?style=flat-square)
+- [Zipline](https://zipline.fast/docs/mcp) - Hosted MCP server (`codex mcp add zipline --url https://zipline.fast/mcp`) letting Codex read GitHub Actions job logs and re-run jobs on Zipline's runners; 12,000 free vCPU-minutes a month, then usage-based billing.
 
 ## IDE & Editor Integrations
 
