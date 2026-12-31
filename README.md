@@ -372,6 +372,7 @@ Codex can connect to MCP servers (as client) and expose itself as an MCP server 
 - [Spobi/context-carwash](https://github.com/Spobi/context-carwash) - Context window size monitor and `/wash` handoff workflow for resetting long Codex and Claude Code sessions cleanly. ![GitHub stars](https://img.shields.io/github/stars/Spobi/context-carwash?style=flat-square)
 - [lucasbabur/cutokyo](https://github.com/lucasbabur/cutokyo) - Local desktop app, CLI, and read-only MCP server to search, resume, and analyze Codex, Claude Code, and OpenCode sessions. ![GitHub stars](https://img.shields.io/github/stars/lucasbabur/cutokyo?style=flat-square)
 - [Ann-Diana/codex-claude-code-chat-exporter](https://github.com/Ann-Diana/codex-claude-code-chat-exporter) - Local-first CLI and VS Code extension exporting Codex and Claude Code history to Markdown, HTML, DOCX, and searchable PDF. ![GitHub stars](https://img.shields.io/github/stars/Ann-Diana/codex-claude-code-chat-exporter?style=flat-square)
+- [bjfqdclf/chatsift](https://github.com/bjfqdclf/chatsift) - Turn daily Claude Code, Codex, OpenCode, Gemini CLI and Antigravity sessions into Obsidian daily notes and a topic wiki, searchable by agents via a read-only MCP server. ![GitHub stars](https://img.shields.io/github/stars/bjfqdclf/chatsift?style=flat-square)
 
 ## Model Providers & Proxies
 
