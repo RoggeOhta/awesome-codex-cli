@@ -403,6 +403,7 @@ Use `codex exec` for non-interactive automation in pipelines.
 - [agentrail-co/software-factory](https://github.com/agentrail-co/software-factory) - Local-first software factory running Codex CLI in isolated sandboxes with offline deterministic verification gates and commit-level human approval. ![GitHub stars](https://img.shields.io/github/stars/agentrail-co/software-factory?style=flat-square)
 - [zhuhaow/codex-fixes](https://github.com/zhuhaow/codex-fixes) - Diagnostic CLI that checks local Codex CLI installations for known issues and applies community-maintained fixes. ![GitHub stars](https://img.shields.io/github/stars/zhuhaow/codex-fixes?style=flat-square)
 - [benthompsondev/usageloop](https://github.com/benthompsondev/usageloop) - Opt-in scheduler for starting and rolling five-hour Codex allowance windows on Windows and Linux with banked-reset reminders. ![GitHub stars](https://img.shields.io/github/stars/benthompsondev/usageloop?style=flat-square)
+- [wenfengwang/paddock](https://github.com/wenfengwang/paddock) - Self-hosted platform that runs the unmodified Codex CLI (`harness: codex`) as a long-lived agent with its own sandbox, memory and git history, woken by GitHub webhooks and cron schedules and driven from TypeScript and Go SDKs. ![GitHub stars](https://img.shields.io/github/stars/wenfengwang/paddock?style=flat-square)
 
 
 ### Patterns
