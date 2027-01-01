@@ -273,6 +273,7 @@ Codex can connect to MCP servers (as client) and expose itself as an MCP server 
 - [wuisabel-gif/MemWhale](https://github.com/wuisabel-gif/MemWhale) - Local-first SQLite terminal memory MCP server recording commands, output, errors, and working fixes for Codex CLI. ![GitHub stars](https://img.shields.io/github/stars/wuisabel-gif/MemWhale?style=flat-square)
 - [cocoindex-io/cocomem](https://github.com/cocoindex-io/cocomem) - Session-log memory MCP server indexing `~/.codex/sessions` and `archived_sessions` so Codex can search its own past runs. ![GitHub stars](https://img.shields.io/github/stars/cocoindex-io/cocomem?style=flat-square)
 - [hjqcan/GoodMemory](https://github.com/hjqcan/GoodMemory) - Local-first SQLite memory layer for Codex CLI combining managed recall hooks with read-only MCP inspection and opt-in writeback. ![GitHub stars](https://img.shields.io/github/stars/hjqcan/GoodMemory?style=flat-square)
+- [sharafutdinovdi/revit-model-mcp](https://github.com/sharafutdinovdi/revit-model-mcp) - MCP server and Windows add-in that let Codex read, check and edit live Autodesk Revit 2022 to 2027 models, with one Undo entry per transactional edit. ![GitHub stars](https://img.shields.io/github/stars/sharafutdinovdi/revit-model-mcp?style=flat-square)
 
 ### Codex as MCP Server
 
