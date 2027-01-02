@@ -293,6 +293,7 @@ Codex can connect to MCP servers (as client) and expose itself as an MCP server 
 - [ateymoori/oh-my-android](https://github.com/ateymoori/oh-my-android) - macOS Android Emulator and ADB control panel shipping an MCP server (`codex mcp add oh-my-android -- ohmyandroid-mcp`) for app inspection and control. ![GitHub stars](https://img.shields.io/github/stars/ateymoori/oh-my-android?style=flat-square)
 - [LambdaTest/embody](https://github.com/LambdaTest/embody) - Hosted MCP server (`codex mcp add embody`) and Apache-2.0 skills leasing real iOS/Android devices, simulators, and desktops to Codex; credit-based cloud usage. ![GitHub stars](https://img.shields.io/github/stars/LambdaTest/embody?style=flat-square)
 - [frankShan001/CutVoke](https://github.com/frankShan001/CutVoke) - Local-first desktop video editor with a built-in MCP server letting Codex edit multi-track timelines alongside you. ![GitHub stars](https://img.shields.io/github/stars/frankShan001/CutVoke?style=flat-square)
+- [Muzaqil555/gemini-pro-mcp](https://github.com/Muzaqil555/gemini-pro-mcp) - MCP server (`codex mcp add gemini-pro -- uvx gemini-pro-mcp`) that lets Codex ask Gemini for code reviews and sourced web research through the Antigravity CLI on your own Google AI plan. ![GitHub stars](https://img.shields.io/github/stars/Muzaqil555/gemini-pro-mcp?style=flat-square)
 
 ## IDE & Editor Integrations
 
