@@ -477,6 +477,7 @@ Tools that bridge Codex with other AI coding agents.
 - [mostafasudo/worktree-compose](https://github.com/mostafasudo/worktree-compose) - Zero-config Docker Compose manager and MCP server giving each parallel Codex Git worktree isolated ports, containers, and databases. ![GitHub stars](https://img.shields.io/github/stars/mostafasudo/worktree-compose?style=flat-square)
 - [Kernel-Hunter/mudroom](https://github.com/Kernel-Hunter/mudroom) - macOS app and CLI running Codex CLI inside a local Linux micro-VM on a copy-on-write clone of your repo with PR-style diff review. ![GitHub stars](https://img.shields.io/github/stars/Kernel-Hunter/mudroom?style=flat-square)
 - [finogeeks/finsafe](https://github.com/finogeeks/finsafe) - OS-enforced zero-trust sandboxing for Codex CLI across Windows, macOS, and Linux, including a Windows Codex app-server wrapper. ![GitHub stars](https://img.shields.io/github/stars/finogeeks/finsafe?style=flat-square)
+- [vkpdeveloper/vmbridge](https://github.com/vkpdeveloper/vmbridge) - Self-hosted gateway whose `vb codex` command opens Codex CLI on a cloud VM from your own provider account, in a new Git worktree, with idle VMs sleeping until your next message. ![GitHub stars](https://img.shields.io/github/stars/vkpdeveloper/vmbridge?style=flat-square)
 
 ## Account & Auth
 
